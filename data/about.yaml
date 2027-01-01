@@ -1,0 +1,20 @@
+intro:
+  - I'm a DevOps engineer from India. I started with Java and test automation, moved into CI/CD, and now lead a DevOps team in Noida.
+  - "Outside work I build my own software: automation tools, and a text-to-speech AI model."
+skills:
+  - {name: CI/CD, items: "GitLab CI/CD, Jenkins, GitHub Actions, SonarQube, Nexus"}
+  - {name: Containers, items: "Docker, Docker Compose, Kubernetes, Helm"}
+  - {name: Cloud, items: "AWS (EKS, EC2, S3, Fargate, ALB), Terraform"}
+  - {name: AI infrastructure, items: "MLflow, PyTorch, Ollama, GPU workloads"}
+  - {name: Monitoring, items: "Prometheus, Grafana"}
+  - {name: Languages, items: "Python, Shell, Java, SQL"}
+certifications:
+  - {name: GitLab Services Engineer Professional, url: "https://www.credly.com/badges/514c82d0-a87a-4062-ac55-a02195455d53/public_url"}
+  - {name: GitLab CI/CD Associate, url: "https://www.credly.com/badges/24b184c3-ff50-47fa-bd97-bcd1da1f46ed/public_url"}
+  - {name: GitLab Project Management Associate, url: "https://www.credly.com/badges/26ad62be-4ac4-4034-a992-a0aa730f5f2c/public_url"}
+  - {name: GitLab Git Associate, url: "https://www.credly.com/badges/bb081d6d-10e0-4b8d-a348-c0e60904c5ff/public_url"}
+  - {name: "Java Full Stack Developer, Udemy"}
+  - {name: "Java J2EE, Java By Kiran"}
+education:
+  - {name: Master of Computer Applications, place: Chandigarh University, dates: 2022 - 2024}
+  - {name: Bachelor of Science, place: "Dr. PDKV, Akola", dates: 2017 - 2021}

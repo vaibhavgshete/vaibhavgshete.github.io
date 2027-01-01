@@ -1,0 +1,6 @@
+<li class="card glass">
+  <h3>{{ .name }}</h3>
+  <p>{{ .text }}</p>
+  <p class="tools">{{ delimit .tools " · " }}</p>
+  {{ with .github }}<a class="card-link" href="{{ . }}">See it on GitHub →</a>{{ end }}{{ with .log }}<a class="card-link" href="{{ . }}">Follow it in my log →</a>{{ end }}{{ with .note }}<span class="private">{{ . }}</span>{{ end }}
+</li>

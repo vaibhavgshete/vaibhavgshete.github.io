@@ -1,0 +1,47 @@
+- company: Raphe mPhibr
+  place: Noida, India
+  roles:
+    - title: Assistant Head of Department - DevOps
+      dates: Sep 2026 - Present
+      points:
+        - Lead a team that builds and maintains scalable DevOps platforms for reliable, secure software delivery.
+        - Manage and load-balance GitLab Runners across multiple servers, for high availability and steady CI/CD throughput.
+        - Set up MLflow so AI teams can track experiments, version models and manage fine-tuning.
+    - title: Software Research Engineer
+      dates: Oct 2025 - Sep 2026
+      points:
+        - Designed CI/CD pipelines, containerized workflows and infrastructure automation that sped up development and testing.
+        - Deployed multi-service applications with Docker Compose and started their move to Kubernetes.
+        - Benchmarked GPU workloads for speed and resource use.
+  tools: GitLab CI/CD, Docker, Kubernetes, MLflow, Python
+- company: Fineshift Software
+  place: Pune, India
+  roles:
+    - title: DevOps Engineer - CI/CD Infrastructure
+      dates: Nov 2024 - Oct 2025
+      points:
+        - Built scalable CI/CD infrastructure with GitLab Runners and Docker, covering automated build, test and release.
+        - Ran 50+ test workloads at the same time in containers.
+        - Automated log collection and storage, so teams could check results faster.
+  tools: GitLab, Docker, Cppcheck, Linux
+- company: Datamato Technologies
+  place: Pune, India
+  roles:
+    - title: Engineer - CI/CD and Automation
+      dates: Apr 2022 - Nov 2024
+      points:
+        - Built one-click deployment with GitLab CI/CD and Shell for database and file releases, cutting deployment effort by up to 90%.
+        - Led CI/CD automation for enterprise applications with Jenkins, SonarQube and Nexus, making release cycles 60% shorter and cutting manual work by over 75%.
+        - Deployed and managed 20+ microservices on AWS EKS with Kubernetes, Helm, Docker and Nginx Ingress.
+        - Brought 45+ application modules into shared CI/CD pipelines.
+  tools: GitLab, Jenkins, SonarQube, Nexus, AWS, Kubernetes, Helm, Nginx, Spring Boot, Shell
+- company: Java By Kiran
+  place: Pune, India
+  roles:
+    - title: Intern - Java and Test Automation
+      dates: Nov 2021 - Apr 2022
+      points:
+        - Learned core Java and object-oriented programming by building applications.
+        - Wrote automated browser tests with Selenium.
+        - Tested web applications by hand and reported bugs.
+  tools: Java, Selenium, Web testing

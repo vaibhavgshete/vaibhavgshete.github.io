@@ -1,0 +1,9 @@
+# Local preview: docker compose up, then open http://localhost:1315
+services:
+  hugo:
+    image: ghcr.io/gohugoio/hugo:v0.145.0
+    command: server --bind 0.0.0.0 --port 1315 --poll 1s
+    ports:
+      - "127.0.0.1:1315:1315"
+    volumes:
+      - .:/project

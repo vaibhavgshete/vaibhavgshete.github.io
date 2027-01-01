@@ -1,0 +1,17 @@
+{{ define "main" }}
+<section class="page-head"><h1>{{ .Title }}</h1><p class="lead">{{ .Description }}</p></section>
+{{ range site.Data.experience }}
+<section class="row">
+  <div class="row-side"><h2>{{ .company }}</h2><p>{{ .place }}</p></div>
+  <div>
+    {{ range .roles }}
+    <div class="role">
+      <h3>{{ .title }}</h3><p class="dates">{{ .dates }}</p>
+      <ul>{{ range .points }}<li>{{ . }}</li>{{ end }}</ul>
+    </div>
+    {{ end }}
+    {{ with .tools }}<p class="used">{{ . }}</p>{{ end }}
+  </div>
+</section>
+{{ end }}
+{{ end }}

@@ -1,0 +1,18 @@
+{{ define "main" }}
+<section class="page-head"><h1>{{ .Title }}</h1><p class="lead">{{ .Description }}</p></section>
+<section class="row">
+  <dl class="pairs stacked">
+    <div><dt>Email</dt><dd><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></dd></div>
+    <div><dt>LinkedIn</dt><dd><a href="{{ site.Params.linkedin }}">vaibhavgshete</a></dd></div>
+    <div><dt>GitHub</dt><dd><a href="{{ site.Params.github }}">vaibhavgshete</a></dd></div>
+    <div><dt>Location</dt><dd>India</dd></div>
+  </dl>
+  <form class="glass" action="https://formsubmit.co/{{ site.Params.email }}" method="POST">
+    <label>Your name<input name="name" autocomplete="name" required></label>
+    <label>Your email<input type="email" name="email" autocomplete="email" required></label>
+    <label>Message<textarea name="message" rows="6" required></textarea></label>
+    <input type="hidden" name="_subject" value="Message from vaibhavgshete.com">
+    <button class="btn" type="submit">Send message</button>
+  </form>
+</section>
+{{ end }}

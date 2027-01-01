@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {{ $title := cond .IsHome "Vaibhav Shete | DevOps, automation and text-to-speech" (printf "%s | Vaibhav Shete" .Title) }}
+  {{ $desc := .Description | default site.Params.description }}
+  <title>{{ $title }}</title>
+  <meta name="description" content="{{ $desc }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ $title }}">
+  <meta property="og:description" content="{{ $desc }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  <meta property="og:image" content="{{ "assets/img/my-profile-img.jpg" | absURL }}">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="{{ .Permalink }}">
+  <link rel="icon" type="image/svg+xml" href="{{ "assets/img/favicon.svg" | relURL }}">
+  <link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
+  <script>
+    // Use the visitor's saved theme, or else their device's setting (runs early, so the page never flashes)
+    (function () {
+      var t; try { t = localStorage.getItem("theme"); } catch (e) {}
+      document.documentElement.dataset.theme = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header glass">
+    <a class="brand" href="{{ "/" | relURL }}">Vaibhav Shete</a>
+    <nav aria-label="Main">
+      {{ $page := . }}
+      {{ range site.Menus.main }}<a href="{{ .URL }}"{{ if $page.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a>{{ end }}
+      <button class="theme-btn" aria-label="Switch between light and dark" title="Light / dark">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 2.8a7.2 7.2 0 0 1 0 14.4z" fill="currentColor"/></svg>
+      </button>
+    </nav>
+  </header>
+  <main>{{ block "main" . }}{{ end }}</main>
+  <footer class="site-footer">
+    <span>© {{ now.Year }} Vaibhav Shete</span>
+    <span class="links"><a href="{{ site.Params.github }}">GitHub</a><a href="{{ site.Params.linkedin }}">LinkedIn</a><a href="mailto:{{ site.Params.email }}">Email</a></span>
+  </footer>
+  <script>
+    document.querySelector(".theme-btn").addEventListener("click", function () {
+      var r = document.documentElement, t = r.dataset.theme === "dark" ? "light" : "dark";
+      r.dataset.theme = t;
+      try { localStorage.setItem("theme", t); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

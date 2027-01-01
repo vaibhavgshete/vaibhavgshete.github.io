@@ -1,0 +1,4 @@
+{{ define "main" }}
+<section class="page-head"><h1>{{ .Title }}</h1><p class="lead">{{ .Description }}</p></section>
+<ul class="cards">{{ range site.Data.projects }}{{ partial "project.html" . }}{{ end }}</ul>
+{{ end }}

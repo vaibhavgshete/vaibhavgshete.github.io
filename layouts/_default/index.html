@@ -1,0 +1,22 @@
+{{ define "main" }}
+<section class="hero">
+  <div class="hero-text">
+    <h1>I build systems that help teams ship software and serve AI models.</h1>
+    <div class="who">
+      <img src="{{ "assets/img/my-profile-img.jpg" | relURL }}" alt="Vaibhav Shete" width="884" height="884">
+      <p>I'm Vaibhav, a DevOps engineer from India. I'm also building a text-to-speech AI model.</p>
+    </div>
+    <p class="actions"><a class="btn" href="{{ "projects/" | relURL }}">See my projects</a><a class="btn plain glass" href="{{ "contact/" | relURL }}">Contact me</a></p>
+  </div>
+  <div class="shapes">
+    <canvas id="shapes" role="img" aria-label="Small blocks that move to form a pipeline, a whale carrying containers, a cluster of connected containers, a neural network and a sound wave"></canvas>
+    <button class="shape-btn" title="Show the next one" type="button"><span aria-live="polite">CI/CD</span><strong aria-label="Next">→</strong></button>
+  </div>
+</section>
+<section class="block">
+  <h2>Selected work</h2>
+  <ul class="cards">{{ range where site.Data.projects "featured" true }}{{ partial "project.html" . }}{{ end }}</ul>
+  <p class="more"><a href="{{ "projects/" | relURL }}">All projects →</a></p>
+</section>
+<script src="{{ "js/shapes.js" | relURL }}" defer></script>
+{{ end }}

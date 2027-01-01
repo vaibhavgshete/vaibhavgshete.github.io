@@ -1,0 +1,36 @@
+# featured: true = also on the home page. Give each project either a github link or a note.
+- name: Text-to-speech AI
+  featured: true
+  text: Turns a written script into natural speech in my voice, fully offline. It uses an open model today, and I'm building my own.
+  tools: [Python, PyTorch, Docker]
+  log: https://log.vaibhavgshete.com/tts-from-scratch/
+- name: Sentinel AI
+  featured: true
+  text: Watches log files, explains errors using an AI model on your own machine, and remembers past answers so it doesn't ask twice.
+  tools: [Python, Ollama, CLI]
+  github: https://github.com/vaibhavgshete/Sentinal-AI
+- name: System Monitor for Windows
+  featured: true
+  text: A clean, easy-to-read replacement for the Windows Task Manager. Nothing to install.
+  tools: [Python, Windows]
+  github: https://github.com/vaibhavgshete/system-monitor-windows
+- name: Atlas
+  text: A VS Code extension that helps AI coding agents remember how a project fits together. It runs entirely on your machine.
+  tools: [TypeScript, VS Code]
+  github: https://github.com/vaibhavgshete/Atlas
+- name: One-click deployment tool
+  text: Releases database and file changes from a single GitLab button, with up to 90% less effort.
+  tools: [Shell, GitLab, AWS]
+  note: Private work project
+- name: Three-tier app on AWS EKS
+  text: A React, Node.js and MongoDB application running on Kubernetes in AWS, behind a load balancer.
+  tools: [AWS EKS, ALB, ECR, Docker]
+  github: https://github.com/vaibhavgshete/Three-Tier-Application-On-EKS
+- name: Java delivery pipeline
+  text: Builds a Spring Boot app, checks its code quality, packages it and deploys it to Kubernetes.
+  tools: [Jenkins, Maven, SonarQube, Kubernetes]
+  github: https://github.com/vaibhavgshete/java-maven-sonar-docker-k8s-project
+- name: 2048 on EKS Fargate
+  text: The 2048 game on Kubernetes without any servers to manage.
+  tools: [AWS Fargate, Helm, Ingress]
+  github: https://github.com/vaibhavgshete/Game2048-on-EKS
