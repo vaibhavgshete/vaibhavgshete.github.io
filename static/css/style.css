@@ -123,3 +123,16 @@ nav a[href^="https://log."]:hover { background: var(--accent); color: var(--on-a
 .linked:hover, .linked:focus-within { transform: translateY(-6px); border-color: var(--accent); box-shadow: 0 2px 4px rgba(0, 0, 0, 0.06), 0 20px 40px rgba(0, 0, 0, 0.16); }
 .linked:hover h3 { color: var(--accent); }
 @media (prefers-reduced-motion: reduce) { .linked { transition: none; } .linked:hover, .linked:focus-within { transform: none; } }
+
+/* Phones: name, My log and the theme button on the first line; the menu on the second */
+@media (max-width: 720px) {
+  .site-header { padding: 0.7rem 1rem 0.5rem; }
+  .brand { line-height: 2.2rem; white-space: nowrap; }
+  nav { flex-wrap: wrap; justify-content: space-between; gap: 0 0.5rem; }
+  nav a { white-space: nowrap; }
+  nav a[href^="https://log."] { position: absolute; top: 0.8rem; right: 3.6rem; line-height: 1.4; }
+  .theme-btn { position: absolute; top: 0.7rem; right: 0.9rem; width: 2.2rem; }
+  main, .site-footer { padding-left: 1.1rem; padding-right: 1.1rem; }
+  .card, form { padding: 1.3rem; }
+  .links { flex-wrap: wrap; }
+}
