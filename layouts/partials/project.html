@@ -1,4 +1,4 @@
-<li class="card glass">
+<li class="card glass{{ if or .github .log }} linked{{ end }}">
   <h3>{{ .name }}</h3>
   <p>{{ .text }}</p>
   <p class="tools">{{ delimit .tools " · " }}</p>
