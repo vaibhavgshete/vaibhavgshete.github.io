@@ -1,17 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <defs>
-    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
-      <stop offset="0%" stop-color="#111827"/>
-      <stop offset="100%" stop-color="#0b0f19"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" x2="1" y1="0" y2="1">
-      <stop offset="0%" stop-color="#7dd3fc"/>
-      <stop offset="100%" stop-color="#149ddd"/>
-    </linearGradient>
-  </defs>
-  <rect width="64" height="64" rx="18" fill="url(#bg)"/>
-  <rect x="4.5" y="4.5" width="55" height="55" rx="13.5" fill="none" stroke="#334155"/>
-  <path d="M16 20l10 24 10-24" fill="none" stroke="#f8fafc" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
-  <path d="M34 20h8c4.418 0 8 3.582 8 8s-3.582 8-8 8h-5.5" fill="none" stroke="#f8fafc" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
-  <path d="M41 45h9" fill="none" stroke="url(#accent)" stroke-linecap="round" stroke-width="5"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#232528"/><g fill="none" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"><path d="M9 18 19.500 46 30 18" stroke="#f4f5f5"/><path d="M54 21C51.500 18.500 48.500 17.500 46 17.500 41.500 17.500 38.500 20.500 38.500 24.300 38.500 33 54.500 30.500 54.500 39.500 54.500 43.500 51 46.500 46.500 46.500 43 46.500 40 45.200 37.500 42.500" stroke="#5cc4b3"/></g></svg>
